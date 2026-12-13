@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PRISMFALL</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #241433;
+      color: #fff7e6;
+      font-family: 'Trebuchet MS', Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+    canvas {
+      display: block;
+      background: #180a22;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      border-radius: 8px;
+    }
+    #status {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #ffc21f;
+      letter-spacing: 0.5px;
+    }
+    .instructions {
+      margin-top: 8px;
+      font-size: 13px;
+      color: #a1c4fd;
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="status"></div>
+  <div class="instructions">Click cards &amp; buttons to play. Keys 1-6 to play cards, Space/Enter to End Turn.</div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
